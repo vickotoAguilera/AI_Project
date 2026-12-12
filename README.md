@@ -76,11 +76,16 @@ git push -u origin main
 
 ## Capturas de pantalla del proceso
 
-En caso de agregar mis capturas del proceso en una carpeta `screenshots/` dentro de este mismo repositorio, las dejaré enlazadas acá abajo para mostrar cada etapa visualmente:
+Acá dejo las capturas que saqué para mostrar cómo quedó el repositorio en GitHub, el código en Visual Studio Code y la ejecución funcionando en la terminal:
 
-- Creación del repositorio en GitHub
-- Código abierto en Visual Studio Code
-- Ejecución del script en la terminal y subida de cambios
+### Repositorio creado en GitHub
+![Repositorio AI_Project en GitHub](screenshots/01_repositorio_github.png)
+
+### Código del sistema de recomendación en Visual Studio Code
+![Código de recommendation_system.py](screenshots/02_codigo_recommendation_system.png)
+
+### Ejecución en terminal y estado de Git
+![Ejecución en terminal y estado de Git](screenshots/03_ejecucion_terminal.png)
 
 ## Material que consulté
 
